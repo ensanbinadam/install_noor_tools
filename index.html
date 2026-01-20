@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تثبيت أدوات نور الذكية</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            text-align: center;
+            padding: 50px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 { color: #2196F3; margin-bottom: 10px; }
+        p { color: #555; font-size: 18px; line-height: 1.6; }
+        
+        /* تصميم الزر الذي سيتم سحبه */
+        .bookmarklet-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #2196F3, #21CBF3);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 20px;
+            margin-top: 20px;
+            border: 2px dashed #0d47a1;
+            cursor: move; /* يغير شكل الماوس ليدل على السحب */
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.4);
+            transition: all 0.3s ease;
+        }
+        .bookmarklet-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(33, 150, 243, 0.6);
+        }
+        .instruction {
+            background: #fff3cd;
+            color: #856404;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border: 1px solid #ffeeba;
+            text-align: right; /* محاذاة لليمين لسهولة القراءة */
+        }
+        .steps-list {
+            margin: 0;
+            padding-right: 20px;
+        }
+        .steps-list li {
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .note {
+            font-size: 14px;
+            color: #d9534f;
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #faebcc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>أدوات نور الذكية 🚀</h1>
+        <p>هذه الأداة تساعدك على تصدير درجات وكشوف نظام نور إلى (Excel, Word, PDF) بضغطة زر واحدة.</p>
+
+        <div class="instruction">
+            <h3 style="margin-top: 0; color: #856404; text-align: center;">👇 طريقة التثبيت والاستخدام:</h3>
+            <ol class="steps-list">
+                <li>تأكد أولاً من ظهور <strong>شريط الإشارات (المفضلة)</strong> في متصفحك بالأعلى.</li>
+                <li>قم <strong>بسحب الزر الأزرق</strong> الموجود في الأسفل، وأفلته داخل شريط الإشارات.</li>
+                <li>اذهب لصفحة التقرير في نظام نور، ثم اضغط على الأداة من الشريط لتظهر لك الأزرار.</li>
+            </ol>
+            <div class="note">
+                ⚠️ <strong>تنبيه هام:</strong> عند ضغط زر التصدير (خاصة الإكسل)، يرجى الانتظار قليلاً حتى ينتهي التحميل، خصوصاً إذا كان الجدول يحتوي على بيانات كثيرة.
+            </div>
+        </div>
+
+        <a class="bookmarklet-btn" href="javascript:(function(){var c=document.querySelector('.MSRS-RVC')||document.querySelector('[id*=\'_ReportViewer\']');if(!c){alert('⚠️ يرجى فتح تقرير الدرجات أو الكشوف أولاً.');return;}var id=c.id;var b=document.getElementById('noor-tools-fa');if(b)b.remove();var d=document.createElement('div');d.id='noor-tools-fa';d.style.cssText='position:fixed;bottom:20px;left:20px;z-index:99999;background:#fff;padding:10px;border-radius:50px;box-shadow:0 5px 15px rgba(0,0,0,0.2);display:flex;gap:10px;border:1px solid #ccc;direction:ltr';function k(t,co,f){var z=document.createElement('button');z.innerHTML=t;z.style.cssText='background:'+co+';color:#fff;border:none;padding:8px 15px;border-radius:20px;cursor:pointer;font-weight:bold;font-family:Tahoma;font-size:13px;';z.onclick=function(){try{window.$find(id).exportReport(f);}catch(e){alert('انتظر تحميل التقرير بالكامل');}};return z;}d.appendChild(k('Excel 📊','#217346','EXCELOPENXML'));d.appendChild(k('Word 📝','#2b579a','WORDOPENXML'));d.appendChild(k('PDF 📕','#b30b00','PDF'));var x=document.createElement('span');x.innerHTML='✖';x.style.cssText='color:#999;cursor:pointer;align-self:center;margin-left:5px;';x.onclick=function(){d.remove();};d.appendChild(x);document.body.appendChild(d);})();" title="اسحبني لشريط المفضلة">
+            أدوات نور الذكية 🖱️
+        </a>
+
+        <p style="margin-top: 30px; font-size: 14px; color: #999;">
+            برمجة وتطوير: معلم مخلص للزملاء ❤️<br>
+            تعمل بكفاءة على: Chrome, Edge, Firefox
+        </p>
+    </div>
+
+</body>
+</html>
